@@ -20,11 +20,11 @@
   <a href="https://github.com/open-img-cloud/gentoo-linux/issues">Report an issue</a>
 </p>
 
-Gentoo Linux cloud image (qcow2) for **OpenStack** and **Proxmox**: Gentoo publishes no
-maintained cloud image, so this one is built from a fresh stage3 with
-[diskimage-builder](https://docs.openstack.org/diskimage-builder/), made ready for both clouds
-with the same rules as every [openimages.cloud](https://openimages.cloud) image, signed with
-Sigstore cosign and boot-tested on a real OpenStack before it is published.
+Gentoo Linux cloud image (qcow2) for **OpenStack** and **Proxmox**: Gentoo publishes no maintained
+cloud image, so this one is built from a fresh stage3 with
+[diskimage-builder](https://docs.openstack.org/diskimage-builder/), made ready for both clouds with
+the same rules as every [openimages.cloud](https://openimages.cloud) image, signed with Sigstore
+cosign and boot-tested on a real OpenStack before it becomes the `latest/` version.
 
 ## At a glance
 
